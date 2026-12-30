@@ -4,9 +4,9 @@ title: Teaching
 ---
 
 <p>
-I write my courses as open textbooks. Each book comes with lecture slides,
-problem sets with solutions, and practice exams, and the full source is on
-GitHub so other instructors can use or adapt it for their own teaching.
+Teaching materials for two courses in law and economics: a textbook, lecture
+slides, problem sets with solutions, and practice exams for each. The full
+source is on GitHub so other instructors can use or adapt it.
 Everything is released under
 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 </p>
@@ -16,7 +16,7 @@ Everything is released under
 
 <p>
 {{ b.blurb }}
-<br><i>{{ b.level }} level, in {{ b.language }}. Developed for {{ b.taught }}.</i>
+<br><i>{{ b.level }} level, in {{ b.language }}.</i>
 </p>
 
 <p>

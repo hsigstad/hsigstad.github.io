@@ -6,7 +6,7 @@ Jekyll site deployed via GitHub Pages at https://hsigstad.github.io/.
 
 - Personal academic landing page (`index.html`, `_pages/`)
 - Project-specific subsites under top-level dirs (`procure/`, `saude/`, `bind/`)
-- Teaching page (`_pages/teaching.md`, entries in `_data/teaching.yml`): the open textbooks. `book-gra6296.html` and `book.html` are redirect stubs to the new English book.
+- Teaching page (`_pages/teaching.md`, entries in `_data/teaching.yml`): the open textbooks.
 - Data viewers (`viewer.html`)
 
 ## How project sites get here
