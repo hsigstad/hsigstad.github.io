@@ -16,8 +16,9 @@ requires any previous exposure to economics.
 The books are meant to be used with AI. Students can work with the book
 through their AI assistant, and the materials include prompts for getting AI
 feedback on their economic reasoning and for generating practice exam
-questions. The books were written with heavy help from AI, with linters and
-Claude skills that keep terminology and models consistent across chapters.
+questions. The books were written with heavy help from AI, starting from my
+pre-AI lecture slides and transcripts of my lectures. Linters and Claude skills
+keep terminology and models consistent across chapters.
 </p>
 
 <p>
