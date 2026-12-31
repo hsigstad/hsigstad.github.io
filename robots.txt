@@ -1,10 +1,21 @@
 ---
 layout: none
 ---
+{%- comment -%}
+Private paths are listed once here and repeated in every group below:
+a crawler that matches a named group ignores the * group entirely.
+{%- endcomment -%}
+{%- assign private = "/procure/,/connect/,/s4ud3/,/corruption/,/viewer.html" | split: "," -%}
+{%- assign ai_bots = "GPTBot,ClaudeBot,anthropic-ai,Google-Extended,CCBot,PerplexityBot,Applebot-Extended,Bytespider,Amazonbot" | split: "," %}
 User-agent: *
-Disallow: /procure/
-Disallow: /connect/
-Disallow: /s4ud3/
-Disallow: /corruption/
-Disallow: /viewer.html
+{% for p in private %}Disallow: {{ p }}
+{% endfor %}
+# AI/LLM crawlers are welcome (same private-path rules as above)
+{% for bot in ai_bots %}
+User-agent: {{ bot }}
+Allow: /
+{% for p in private %}Disallow: {{ p }}
+{% endfor %}{% endfor %}
 Sitemap: {{ site.url }}/sitemap.xml
+Sitemap: {{ site.url }}/economic-analysis-of-law/sitemap.xml
+Sitemap: {{ site.url }}/rettsokonomi/sitemap.xml
